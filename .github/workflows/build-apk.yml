@@ -127,6 +127,7 @@ jobs:
           </resources>
           EOF
 
+          python3 -m pip install -q pillow
           python3 - << 'PYEOF'
           from PIL import Image, ImageDraw
           def mk(sz, path):
