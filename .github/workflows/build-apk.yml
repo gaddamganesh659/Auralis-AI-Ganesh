@@ -174,7 +174,7 @@ jobs:
           import java.util.ArrayList;
           import java.util.List;
           public class MainActivity extends AppCompatActivity {
-              private static final String APP_URL = "https://" + "ganesh-auralis-ai001.netlify.app";
+              private static final String APP_URL = "https://" + "gaddamganesh659.github.io/Auralis-AI-Ganesh/";
               private static final int REQ_PERMS = 1001;
               private static final int REQ_FILE_CHOOSER = 1002;
               private WebView webView;
